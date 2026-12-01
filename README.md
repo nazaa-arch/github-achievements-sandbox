@@ -6,3 +6,4 @@ Co-authored commit test with @aaarchn.
 
 Co-authored contribution with @nazaa-arch.
 Pair programming session with @nazaa-arch.
+Squash-merged co-authored session with @nazaa-arch.
